@@ -1,35 +1,33 @@
-## Ahmet Yasin Çelik
+# Ahmet Yasin Çelik
 
-Electrical & Electronics Engineering student at Marmara University.
+**Electrical & Electronics Engineering** · Marmara University · Istanbul, Türkiye  
+[LinkedIn](https://www.linkedin.com/in/ahmet-yasin-%C3%A7elik/)
 
-I work where hardware meets software — systems that sense the physical world,
-decide in real time, and act on it.
+I like taking an idea from the first circuit to a working product. I choose sensors, design circuits and build software that turns measurements into control decisions. I’ve also led teams building an electric vehicle and a web platform.
 
-### Interested in
+## Inside the greenhouse
 
-- **Embedded systems** — bare-metal ARM, real-time operating systems, communication protocols
-- **Edge AI** — running machine learning on microcontrollers, under real memory,
-  power and timing constraints
-- **Computer vision** — camera calibration, geometry, detection and tracking
-- **Control systems** — sensor fusion, feedback loops, stabilization
-- **Systems engineering** — carrying a system from mechanics through electronics to software
+What if a greenhouse could act on a forecast instead of waiting for conditions to change?
 
-### Background
+For our capstone, we built **two 1 m³ greenhouses** to compare conventional automation with a controller that uses a world model. I selected the sensors, developed the model to predict how conditions would change, and built the web infrastructure.
 
-- Founded **Whaleer**, an algorithmic trading platform — backend services, data pipelines
-  and micropayment infrastructure
-- Team captain, **Teknofest Efficiency Challenge** — electric vehicle and domestic electric
-  motor development. Design Award, Promotion & Dissemination Award
-- Internship at **AtomUp** — electronics production, field requirement analysis, drone development
-- Machine learning, automation and web platform work across several personal projects
+**Data collection**  
+`Sensors` → `Custom PCB + ESP32` → `Python`
 
-### Tools
+## Other projects
 
-`C` · `Python` · `JavaScript / TypeScript` · `STM32` · `Linux` · `PostgreSQL` ·
-`TensorFlow / PyTorch` · `React / Next.js` · `Fusion 360` · `Git`
+| Project | My contribution |
+| :--- | :--- |
+| **Industrial monitoring** · Kaizenn Grup | Worked on STM32 circuit design, sensor integration and testing for a remote production monitoring system deployed in factories. Coordinated tasks across a team of five. |
+| **Electric vehicle** · TEKNOFEST Efficiency Challenge | Designed the vehicle control system, motor controller, braking system and bodywork. I captained Maga Solo, a team of 10 that reached the 2021 finals and won awards for technical design and outreach. |
+| **Whaleer** · TÜBİTAK 2209-A | Founded a trading automation platform and worked on backend services and data management on Linux. Our five-person team launched in about a year and reached nearly 100 users. |
 
----
+## Tools I use
 
-Pinned repositories show what I'm working on.
+- **Electronics** — KiCad, LTspice, STM32, ESP32, Arduino, I²C, CAN, Bluetooth
+- **Software** — C, Python, Rust, JavaScript, Node.js, Next.js, PostgreSQL, Linux, Git
+- **Design and simulation** — MATLAB, SolidWorks
 
-ahmetyasinc26@gmail.com
+## Research
+
+I contributed MATLAB simulations as a co-author of *Block Interleaving for Quantum Calderbank-Shor-Steane Codes under Burst Errors*. We’re preparing the manuscript for submission.
